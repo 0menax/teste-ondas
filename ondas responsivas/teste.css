@@ -1,0 +1,172 @@
+body {
+  background: linear-gradient(135deg, #0079a2, #21baed, #B9EEFF, #21baed, #0079a2) no-repeat;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  height: 100vh;
+}
+
+/* Containers */
+.ondas,
+.ondas-baixo {
+  position: absolute;
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+  top: 0;
+  left: 0;
+}
+
+/* Onda de cima */
+.onda {
+  position: absolute;
+  width: 1300px;
+  height: 1300px;
+  top: -100%;
+  left: -60%;
+  background: linear-gradient(744deg, #0648ff, #00eeff 60%, #0648ff);
+  border-radius: 40%;
+  opacity: 0.6;
+  animation: onda 20s linear infinite;
+}
+
+.onda:nth-child(2) {
+  animation-duration: 15s;
+}
+.onda:nth-child(3) {
+  animation-duration: 10s;
+}
+
+/* Onda de baixo */
+.ondabaixo {
+  position: absolute;
+  width: 1300px;
+  height: 1300px;
+  bottom: -100%;
+  right: -60%;
+  background: linear-gradient(744deg, #0648ff, #00eeff 60%, #0648ff);
+  border-radius: 40%;
+  opacity: 0.6;
+  animation: ondabaixo 20s linear infinite;
+}
+
+.ondabaixo:nth-child(2) {
+  animation-duration: 15s;
+}
+.ondabaixo:nth-child(3) {
+  animation-duration: 10s;
+}
+
+/* Keyframes */
+@keyframes onda {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+@keyframes ondabaixo {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+/* Responsividade com escalonamento */
+
+@media (max-width: 1920px) {
+  .onda,
+  .ondabaixo {
+    width: 1650px;
+    height: 1650px;
+  }
+}
+
+@media (max-width: 1700px) {
+  .onda,
+  .ondabaixo {
+    width: 1500px;
+    height: 1500px;
+  }
+}
+
+@media (max-width: 1500px) {
+  .onda,
+  .ondabaixo {
+    width: 1300px;
+    height: 1300px;
+  }
+}
+
+@media (max-width: 1440px) {
+  .onda,
+  .ondabaixo {
+    width: 1300px;
+    height: 1300px;
+  }
+}
+
+@media (max-width: 1300px) {
+   .onda,
+  .ondabaixo {
+    width: 1100px;
+    height: 1100px;
+  }
+}
+
+@media (max-width: 1100px) {
+  .onda,
+  .ondabaixo {
+    width: 1000px;
+    height: 1000px;
+  }
+}
+
+@media (max-width: 1000px) {
+  .onda,
+  .ondabaixo {
+    width: 900px;
+    height: 900px;
+  }
+}
+
+@media (max-width:900px) { 
+  .onda,
+  .ondabaixo {
+    width: 850px;
+    height: 850px;
+  }
+
+}
+
+
+@media (max-width:700px) { 
+  .onda,
+  .ondabaixo {
+    width: 800px;
+    height: 800px;
+  }
+
+}
+
+@media (max-width:600px) { 
+  .onda,
+  .ondabaixo {
+    width: 800px;
+    height: 800px;
+  }
+}
+
+@media (max-width:500px) { 
+  .onda,
+  .ondabaixo {
+    width: 750px;
+    height: 750px;
+  }
+
+}
+
+@media (max-width: 480px) { 
+  .onda,
+  .ondabaixo {
+    width: 800px;
+    height: 800px;
+  }
+
+}
